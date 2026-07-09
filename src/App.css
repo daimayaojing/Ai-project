@@ -1,0 +1,31 @@
+
+
+.ant-layout-sider{
+  background-color: #FFF;
+  width: 240px !important;
+  max-width: 240px !important;
+  min-width: 240px !important;
+}
+.ant-menu{
+  width: 100% !important;
+  background: #FFF;
+}
+:where(.css-dev-only-do-not-override-tql0nm).ant-menu-light:not(.ant-menu-horizontal) .ant-menu-item:not(.ant-menu-item-selected):hover, :where(.css-dev-only-do-not-override-tql0nm).ant-menu-light>.ant-menu:not(.ant-menu-horizontal) .ant-menu-item:not(.ant-menu-item-selected):hover{
+  background-color: #1677FF;
+  color: #fff;
+}
+:where(.css-dev-only-do-not-override-tql0nm).ant-menu-light .ant-menu-item-selected{
+   background-color: #1677FF;
+   color: #fff;
+
+}
+.ant-layout-header{
+  text-align: left;
+}
+.anticon-menu-fold{
+  color: #86909C;
+}
+
+
+
+

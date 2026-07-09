@@ -1,0 +1,69 @@
+.chatPage {
+    display       : flex;
+    flex-direction: column;
+    height        : calc(100vh - 100px);
+    color: #343434;
+
+    .chatTop {
+        flex    : 1;
+        height  : calc(100vh - 320px);
+        overflow: auto;
+
+        &::-webkit-scrollbar {
+            display: none;
+        }
+
+        .copieed-un {
+            &:hover {
+                color: #4096ff;
+            }
+        }
+
+        .copieed {
+            color: #4096ff;
+        }
+    }
+
+    .loadBox {
+        width  : 50%;
+        display: flex;
+        color  : #999;
+    }
+
+}
+
+.chatInput {
+    background: #fff;
+    text-align: right;
+    padding   : 10px 20px 20px;
+
+    .ant-input {
+        border       : none;
+        border-radius: 0;
+        box-shadow   : none;
+    }
+}
+
+.chatBottom {
+    display        : flex;
+    justify-content: space-between;
+}
+
+.ant-list-item {
+    border-block-end: none;
+
+    .ant-list-item-meta-content {
+        text-align   : left;
+        padding-right: 20px;
+
+        .ant-list-item-meta-description {
+            background-color: #fff;
+            padding         : 20px 20px 10px 20px;
+            border-radius   : 10px;
+        }
+    }
+}
+
+:where(.css-dev-only-do-not-override-ypkju9).ant-list-split .ant-list-item {
+    border-block-end: none;
+}
